@@ -1,29 +1,1055 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Kha Pham Minh · Các ứng dụng di động</title><meta name="description" content="Kha Pham Minh, lập trình viên app độc lập. Tải 16 ứng dụng trên App Store và Google Play."><meta name="theme-color" content="#0b1020"><meta property="og:title" content="Kha Pham Minh · Các ứng dụng di động"><meta property="og:description" content="Công cụ nhỏ gọn, chạy offline, dễ dùng. Tải trên App Store và Google Play."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet"><style>:root{--bg:#0b1020;--card:#151b30;--line:#262e4a;--tx:#f3f5fb;--mut:#a9b2cf;--ac:#5eead4;--ac2:#818cf8}
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kha Pham Minh · Các ứng dụng di động</title>
+<meta name="description" content="Kha Pham Minh, lập trình viên app độc lập. Tải 16 ứng dụng trên App Store và Google Play.">
+<meta name="theme-color" content="#0a0e1a">
+<meta name="color-scheme" content="dark light">
+<link rel="canonical" href="https://minhkhacld.github.io/apps/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://minhkhacld.github.io/apps/">
+<meta property="og:title" content="Kha Pham Minh · Các ứng dụng di động">
+<meta property="og:description" content="Công cụ nhỏ gọn, chạy offline, dễ dùng. Tải trên App Store và Google Play.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Kha Pham Minh · Các ứng dụng di động">
+<meta name="twitter:description" content="Công cụ nhỏ gọn, chạy offline, dễ dùng. Tải trên App Store và Google Play.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%235eead4'/%3E%3Cstop offset='1' stop-color='%23818cf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='12' fill='%230b1020'%3EKM%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%235eead4'/%3E%3Cstop offset='1' stop-color='%23818cf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='12' fill='%230b1020'%3EKM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Kha Pham Minh","jobTitle":"Lập trình viên ứng dụng độc lập","url":"https://minhkhacld.github.io/apps/","sameAs":["https://apps.apple.com/vn/developer/pham-minh-kha/id1639024793","https://play.google.com/store/apps/developer?id=Kha+Pham+Minh"]}
+</script>
+<script>
+(function(){
+  var t=null;
+  try{t=localStorage.getItem('theme')}catch(e){}
+  if(t!=='light'&&t!=='dark'){
+    t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+  }
+  document.documentElement.setAttribute('data-theme',t);
+  var m=document.querySelector('meta[name="theme-color"]');
+  if(m)m.setAttribute('content',t==='light'?'#eef1f8':'#0a0e1a');
+})();
+</script>
+<style>
+:root {
+  --bg:#0a0e1a;
+  --bg-spot:rgba(129,140,248,.28);
+  --bg-spot2:rgba(94,234,212,.14);
+  --card:#141a2e;
+  --card-hi:#1a2138;
+  --line:#2a3352;
+  --tx:#f3f5fb;
+  --mut:#9aa3c0;
+  --ac:#5eead4;
+  --ac2:#818cf8;
+  --ac-soft:rgba(94,234,212,.14);
+  --btn-line:rgba(255,255,255,.1);
+  --ios-bg:#fff;
+  --ios-fg:#0b1020;
+  --gp-fg:#0b1020;
+  --search-bg:#0f1426;
+  --toast-bg:#ecfdf5;
+  --toast-fg:#065f46;
+  --shadow:0 12px 32px rgba(3,6,18,.4);
+  color-scheme:dark;
+}
+:root[data-theme="light"] {
+  --bg:#eef1f8;
+  --bg-spot:rgba(79,70,229,.12);
+  --bg-spot2:rgba(13,148,136,.12);
+  --card:#fff;
+  --card-hi:#f7f8fd;
+  --line:#d7dcec;
+  --tx:#12141f;
+  --mut:#5a6280;
+  --ac:#0f766e;
+  --ac2:#4f46e5;
+  --ac-soft:rgba(15,118,110,.1);
+  --btn-line:rgba(18,20,31,.08);
+  --ios-bg:#111827;
+  --ios-fg:#fff;
+  --gp-fg:#fff;
+  --search-bg:#fff;
+  --toast-bg:#042f2e;
+  --toast-fg:#ecfdf5;
+  --shadow:0 10px 28px rgba(16,24,48,.08);
+  color-scheme:light;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
-body{font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5;min-height:100vh;background-image:radial-gradient(520px 320px at 85% -40px,rgba(129,140,248,.30),transparent 70%),radial-gradient(460px 300px at 0% 120px,rgba(94,234,212,.16),transparent 70%);background-repeat:no-repeat}
-main{max-width:480px;margin:0 auto;padding:36px 18px calc(36px + env(safe-area-inset-bottom))}
-header{text-align:center;margin-bottom:26px}
-.av{width:92px;height:92px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font-weight:800;font-size:32px;letter-spacing:1px;color:#0b1020;background:linear-gradient(135deg,var(--ac),var(--ac2));box-shadow:0 0 0 4px rgba(94,234,212,.18),0 12px 32px rgba(129,140,248,.35)}
-h1{font-size:24px;font-weight:800;letter-spacing:-.2px}
-.role{color:var(--ac);font-weight:600;font-size:14px;margin-top:2px}
-.tag{color:var(--mut);font-size:14px;margin:10px auto 0;max-width:340px}
-.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
-.chips span{font-size:12px;font-weight:600;padding:5px 11px;border-radius:99px;background:rgba(255,255,255,.07);border:1px solid var(--line);color:#dfe4f5}
-.sec{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1.4px;color:var(--mut);margin:26px 4px 10px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;margin-bottom:12px}
-.top{display:flex;gap:13px;align-items:flex-start}
-.ic{width:60px;height:60px;border-radius:14px;flex:none;background:#222a46;box-shadow:0 2px 8px rgba(0,0,0,.35)}
-.tx{min-width:0}
-h3{font-size:15.5px;font-weight:700;line-height:1.3}
-.tx p{font-size:13px;color:var(--mut);margin-top:3px}
+body{
+  font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  background:var(--bg);
+  color:var(--tx);
+  line-height:1.5;
+  min-height:100vh;
+  background-image:
+    radial-gradient(540px 340px at 88% -50px,var(--bg-spot),transparent 70%),
+    radial-gradient(480px 300px at -10% 140px,var(--bg-spot2),transparent 70%);
+  background-attachment:fixed;
+  background-repeat:no-repeat;
+}
+main{max-width:480px;margin:0 auto;padding:28px 16px calc(40px + env(safe-area-inset-bottom))}
+header{text-align:center;position:relative;margin-bottom:8px}
+.theme{
+  position:absolute;top:0;right:0;
+  width:40px;height:40px;border-radius:12px;
+  border:1px solid var(--line);background:var(--card);color:var(--tx);
+  display:grid;place-items:center;cursor:pointer;
+}
+.theme .ico{width:18px;height:18px}
+:root[data-theme="dark"] .theme .moon{display:none}
+:root[data-theme="light"] .theme .sun{display:none}
+.av{
+  width:92px;height:92px;border-radius:50%;margin:0 auto 14px;
+  display:grid;place-items:center;font-weight:800;font-size:32px;letter-spacing:.5px;
+  color:#0b1020;background:linear-gradient(135deg,var(--ac),var(--ac2));
+  box-shadow:0 0 0 4px var(--ac-soft),0 14px 34px rgba(129,140,248,.28);
+}
+h1{font-size:24px;font-weight:800;letter-spacing:-.3px}
+.role{color:var(--ac);font-weight:600;font-size:13.5px;margin-top:3px}
+.tag{color:var(--mut);font-size:13.5px;margin:10px auto 0;max-width:360px}
+.stats{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.stats span{
+  font-size:11.5px;font-weight:600;padding:5px 11px;border-radius:99px;
+  background:var(--ac-soft);border:1px solid var(--line);color:var(--tx);
+}
+.hint{color:var(--mut);font-size:12.5px;margin:14px 2px 0;text-align:center}
+.toolbar{position:sticky;top:0;z-index:8;margin:16px -16px 6px;padding:10px 16px 12px;
+  background:var(--bg);
+  background:color-mix(in srgb,var(--bg) 88%,transparent);
+  -webkit-backdrop-filter:saturate(1.4) blur(16px);
+  backdrop-filter:saturate(1.4) blur(16px);
+  border-bottom:1px solid var(--line)}
+.actions{margin-top:10px}
+.search{position:relative}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.search input{
+  width:100%;height:44px;border-radius:14px;border:1px solid var(--line);
+  background:var(--search-bg);color:var(--tx);
+  padding:0 42px;font:inherit;font-size:14.5px;outline:none;
+  -webkit-appearance:none;appearance:none;
+}
+.search input::placeholder{color:var(--mut)}
+.search input:focus{border-color:var(--ac);box-shadow:0 0 0 3px var(--ac-soft)}
+.search .mag,.search .wipe{
+  position:absolute;top:0;height:44px;width:42px;display:grid;place-items:center;
+  color:var(--mut);background:none;border:0;padding:0
+}
+.search .mag{left:0;pointer-events:none}
+.search .wipe{right:0;cursor:pointer;color:var(--tx);display:none}
+.search .ico{width:18px;height:18px}
+.search.has-q .wipe{display:grid}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+.chip{
+  font:inherit;font-size:12.5px;font-weight:600;padding:7px 12px;border-radius:99px;
+  border:1px solid var(--line);background:transparent;color:var(--tx);cursor:pointer;
+  min-height:34px
+}
+.chip.is-on{background:var(--tx);color:var(--bg);border-color:transparent}
+.copy-all{
+  width:100%;min-height:44px;border-radius:14px;cursor:pointer;
+  border:1px dashed var(--line);background:var(--ac-soft);color:var(--tx);
+  font:inherit;font-size:13.5px;font-weight:600;
+  display:flex;align-items:center;justify-content:center;gap:8px
+}
+.copy-all .ico{width:18px;height:18px}
+.sec{
+  font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:1.3px;
+  color:var(--mut);margin:22px 4px 10px
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:14px;margin-bottom:12px;box-shadow:var(--shadow)
+}
+.top{display:flex;gap:12px;align-items:flex-start}
+.ic{width:60px;height:60px;border-radius:14px;flex:none;background:#222a46;object-fit:cover;
+  box-shadow:0 2px 8px rgba(0,0,0,.25)}
+:root[data-theme="light"] .ic{background:#e6e9f4}
+:root[data-theme="light"] .copy-all{background:#fff;border-style:solid}
+.tx{min-width:0;flex:1}
+h3{font-size:15.5px;font-weight:700;line-height:1.3;padding-right:2px;overflow-wrap:break-word}
+.tx p{font-size:12.5px;color:var(--mut);margin-top:3px}
+.copy-main{
+  flex:none;width:40px;height:40px;margin-top:-2px;margin-right:-2px;
+  border-radius:12px;border:1px solid var(--line);background:var(--ac-soft);
+  color:var(--tx);cursor:pointer;display:grid;place-items:center;position:relative
+}
+.copy-main .ico,.copy-sm .ico,.copy-all .ico{width:18px;height:18px}
+.ico-check{display:none}
+.is-copied .ico-copy{display:none}
+.is-copied .ico-check{display:block}
+.is-copied.copy-main,.is-copied.copy-sm{background:#10b981;border-color:#10b981;color:#fff}
 .btns{display:flex;gap:8px;margin-top:12px}
-.btn{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;border-radius:12px;font-size:13.5px;font-weight:600;text-decoration:none;transition:transform .12s,filter .12s}
-.btn svg{width:18px;height:18px;flex:none}
-.btn:active{transform:scale(.97)}
-.btn:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
-.ios{background:#fff;color:#0b1020}
-.gp{background:linear-gradient(135deg,var(--ac),var(--ac2));color:#0b1020}
+.split{flex:1;display:flex;min-width:0}
+.btn{
+  flex:1;display:flex;align-items:center;justify-content:center;gap:6px;
+  min-height:44px;padding:0 8px;font-size:13px;font-weight:600;text-decoration:none;
+  border:0;cursor:pointer
+}
+.btn .ico{width:16px;height:16px;flex:none}
+.split .btn{border-radius:12px 0 0 12px}
+.copy-sm{
+  width:40px;flex:none;min-height:44px;border-radius:0 12px 12px 0;
+  border:0;border-left:1px solid var(--btn-line);
+  cursor:pointer;display:grid;place-items:center;color:inherit;position:relative
+}
+.ios{background:var(--ios-bg);color:var(--ios-fg)}
+.split.is-ios .copy-sm{background:var(--ios-bg);color:var(--ios-fg)}
+.gp{background:linear-gradient(135deg,var(--ac),var(--ac2));color:var(--gp-fg)}
+.split.is-gp .copy-sm{background:var(--ac2);color:var(--gp-fg);border-left-color:rgba(11,16,32,.12)}
+:root[data-theme="light"] .split.is-gp .copy-sm{background:var(--ac2);color:#fff}
+.btn:focus-visible,.copy-main:focus-visible,.copy-sm:focus-visible,
+.chip:focus-visible,.copy-all:focus-visible,.theme:focus-visible,input:focus-visible{
+  outline:3px solid var(--ac);outline-offset:2px
+}
+.btn:active,.copy-main:active,.copy-sm:active,.copy-all:active,.chip:active{transform:scale(.97)}
+.dev{
+  margin-top:28px;padding:16px;border:1px solid var(--line);border-radius:20px;
+  background:var(--card)
+}
+.dev h2{font-size:13.5px;font-weight:700;margin-bottom:4px}
+.dev p{font-size:12.5px;color:var(--mut);margin-bottom:12px}
+.empty{display:none;text-align:center;color:var(--mut);padding:28px 8px;font-size:14px}
+body.is-empty .empty{display:block}
+body.is-empty .dev{display:none}
+.group[hidden],.card[hidden]{display:none}
 footer{text-align:center;color:var(--mut);font-size:12.5px;margin-top:28px}
-@media(hover:hover){.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}}
-@media(prefers-reduced-motion:reduce){.btn{transition:none}}</style></head><body><main><header><div class="av" aria-hidden="true">KM</div><h1>Kha Pham Minh</h1><div class="role">Lập trình viên ứng dụng độc lập</div><p class="tag">Làm app nhỏ gọn, chạy mượt, ưu tiên offline và riêng tư. Có mặt trên App Store và Google Play.</p><div class="chips"><span>16 ứng dụng</span><span>Offline-first</span><span>Riêng tư</span></div></header><h2 class="sec">Điểm danh &amp; sự kiện</h2><article class="card"><div class="top"><img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/e4/10/e6e410d4-a131-2f09-a1c8-380d1708884e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>Attendance Tracker Offline</h3><p>Điểm danh một chạm, thống kê tỉ lệ có mặt, xuất Excel. Chạy offline, không cần đăng nhập.</p></div></div><div class="btns"><a class="btn ios" href="https://apps.apple.com/app/id6496849751" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="btn gp" href="https://play.google.com/store/apps/details?id=com.minhkhacld.attendancetracker" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"/></svg><span>Google Play</span></a></div></article><article class="card"><div class="top"><img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/d0/2a/86d02a4a-dd92-1df9-0ddb-72f535c66449/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>Kimon: QR Event Check-In</h3><p>Quét QR check-in khách tại cửa, dữ liệu nằm ngay trong Google Sheet của bạn.</p></div></div><div class="btns"><a class="btn ios" href="https://apps.apple.com/app/id6444737044" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="btn gp" href="https://play.google.com/store/apps/details?id=com.sheetstoapp" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"/></svg><span>Google Play</span></a></div></article><h2 class="sec">Quét mã &amp; bảng tính</h2><article class="card"><div class="top"><img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/4c/4f/6e4c4f0a-de7a-3584-d79c-c3c800632d21/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>Scan to Sheets: QR &amp; Barcode</h3><p>Quét QR/mã vạch và đẩy thẳng vào Google Sheets: kho, tồn kho, điểm danh.</p></div></div><div class="btns"><a class="btn ios" href="https://apps.apple.com/app/id1641310542" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="btn gp" href="https://play.google.com/store/apps/details?id=com.scantogooglesheets" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"/></svg><span>Google Play</span></a></div></article><article class="card"><div class="top"><img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/6a/ba/f66abada-c8d6-7667-ec60-25f0a33a6d36/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>Scan to Excel: QR &amp; Barcode</h3><p>Biến điện thoại thành máy quét mã vạch, xuất dữ liệu ra bảng tính nhanh gọn.</p></div></div><div class="btns"><a class="btn ios" href="https://apps.apple.com/app/id6745003568" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="btn gp" href="https://play.google.com/store/apps/details?id=com.mobiletopcscanner" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"/></svg><span>Google Play</span></a></div></article><article class="card"><div class="top"><img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/d6/8b/0ad68b28-5aab-a003-2ce0-edddada4bd77/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>Scan to Flow: QR &amp; Barcode</h3><p>Mỗi lần quét được gửi tới webhook hoặc API của bạn dưới dạng JSON. Không cần backend.</p></div></div><div class="btns"><a class="btn ios" href="https://apps.apple.com/app/id6446432287" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="btn gp" href="https://play.google.com/store/apps/details?id=com.minhkhacld.fscanstandard" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"/></svg><span>Google Play</span></a></div></article><article class="card"><div class="top"><img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/81/1b/16811b27-222d-40fc-551b-432adae5ef68/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/128x128bb.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>FScan: QR / Barcode / Text</h3><p>Quét QR, mã vạch và trích chữ từ ảnh dưới một giây, đồng bộ lên Google Sheets.</p></div></div><div class="btns"><a class="btn ios" href="https://apps.apple.com/app/id6446367473" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="btn gp" href="https://play.google.com/store/apps/details?id=com.minhkhacld.textdetector" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"/></svg><span>Google Play</span></a></div></article><h2 class="sec">Ảnh &amp; công việc hiện trường</h2><article class="card"><div class="top"><img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/43/36/0a43363d-9ad1-909a-1eee-d9ae2cf38bd6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>Photo Proof: Site Reports</h3><p>Chụp ảnh kèm giờ, GPS, ghi chú rồi xuất báo cáo PDF/Excel chuyên nghiệp.</p></div></div><div class="btns"><a class="btn ios" href="https://apps.apple.com/app/id6808667822" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="btn gp" href="https://play.google.com/store/apps/details?id=com.minhkhacld.photoprove" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"/></svg><span>Google Play</span></a></div></article><article class="card"><div class="top"><img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/fe/4a/99fe4af1-a82d-d859-8b5e-9047ac1c6bbb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>Audity: Daily Safety Checklist</h3><p>Checklist an toàn hằng ngày, hằng tuần: làm trong vài phút, xuất PDF. Dùng offline.</p></div></div><div class="btns"><a class="btn ios" href="https://apps.apple.com/app/id6797194208" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="btn gp" href="https://play.google.com/store/apps/details?id=com.minhkhacld.audity" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"/></svg><span>Google Play</span></a></div></article><article class="card"><div class="top"><img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/3c/2a/ca3c2a2e-743b-4708-46f4-7e0fdd49aeb9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>349: Golden Hour Cam</h3><p>Camera với bộ lọc phim giờ vàng xem trực tiếp, lưới tỉ lệ vàng và tem ngày giờ, vị trí.</p></div></div><div class="btns"><a class="btn ios" href="https://apps.apple.com/app/id6748631428" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a></div></article><article class="card"><div class="top"><img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/56/0b/d9560b26-4908-c9f1-a032-855a79ca4fe2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>Aurea Cam: Camera Composition</h3><p>Lưới bố cục theo thời gian thực giúp bạn chụp ảnh đẹp như nhiếp ảnh gia.</p></div></div><div class="btns"><a class="btn ios" href="https://apps.apple.com/app/id6756518412" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="btn gp" href="https://play.google.com/store/apps/details?id=com.photocomposition" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"/></svg><span>Google Play</span></a></div></article><h2 class="sec">Tiện ích &amp; học tập</h2><article class="card"><div class="top"><img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/bd/b7/c4bdb76a-c2b1-5706-fd07-d25304a46a90/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>LED Board: Pixel Banner</h3><p>Biến điện thoại thành bảng LED cổ vũ cho concert, sân vận động, đón sân bay.</p></div></div><div class="btns"><a class="btn ios" href="https://apps.apple.com/app/id6760245249" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a></div></article><article class="card"><div class="top"><img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/40/ce/4d40cea7-345f-3f06-0909-f11c793e2f69/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>Kept: Daily Promise</h3><p>Mỗi ngày giữ một lời hứa nhỏ với chính mình. Đơn giản, không áp lực chuỗi ngày.</p></div></div><div class="btns"><a class="btn ios" href="https://apps.apple.com/app/id6751644669" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="btn gp" href="https://play.google.com/store/apps/details?id=com.minhkhacld.dailymotivation" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"/></svg><span>Google Play</span></a></div></article><article class="card"><div class="top"><img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/0e/b6/560eb6d0-8106-af6a-c2dc-1f34fc01fa9b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>Email Reader: MSG, EML Viewer</h3><p>Mở và đọc file email .msg, .eml ngay trên điện thoại, xem cả tệp đính kèm.</p></div></div><div class="btns"><a class="btn ios" href="https://apps.apple.com/app/id6472813131" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="btn gp" href="https://play.google.com/store/apps/details?id=com.simplemsgreader" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"/></svg><span>Google Play</span></a></div></article><article class="card"><div class="top"><img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/45/48/8f4548cc-123d-43f5-bff1-cce6807efc78/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>Học Excel</h3><p>Học tin học văn phòng từng bước, có hình minh họa và trắc nghiệm, học cả khi offline.</p></div></div><div class="btns"><a class="btn ios" href="https://apps.apple.com/app/id1639901441" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"/></svg><span>App Store</span></a><a class="btn gp" href="https://play.google.com/store/apps/details?id=com.hocexcel" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"/></svg><span>Google Play</span></a></div></article><article class="card"><div class="top"><img class="ic" src="https://play-lh.googleusercontent.com/8c8D2-72WOWfSih0szqfYTqz4n_yYbmLh5LJKBl6Jvr5vjWUO5BPeoLDRdObQ4qrZrdYIjaNBGJTG_1lRu4JPA=s128" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>Stopwatch to Google Sheets</h3><p>Bấm giờ và lưu kết quả thẳng vào Google Sheets.</p></div></div><div class="btns"><a class="btn gp" href="https://play.google.com/store/apps/details?id=com.stopwatchtogooglesheets" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"/></svg><span>Google Play</span></a></div></article><article class="card"><div class="top"><img class="ic" src="https://play-lh.googleusercontent.com/eLjq6zzZAXvfrFP3DABoOhGIKAwsOvQUAXdQYGtSn6gYpEx8nM5JfsLAJNNOx3-d5C7UJdzIeWntDFlzD7VK1g=s128" alt="" width="60" height="60" loading="lazy"><div class="tx"><h3>Learn And Grow Animals</h3><p>Trò chơi cho bé nuôi và học về 60 con vật với hoạt hình ngộ nghĩnh.</p></div></div><div class="btns"><a class="btn gp" href="https://play.google.com/store/apps/details?id=com.learnandgrowanimals" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"/></svg><span>Google Play</span></a></div></article><footer>© 2026 Kha Pham Minh · Made in Vietnam</footer></main></body></html>
+.toast{
+  position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));
+  transform:translateX(-50%) translateY(16px);
+  background:var(--toast-bg);color:var(--toast-fg);
+  border-radius:999px;padding:10px 16px;font-size:13.5px;font-weight:600;
+  display:flex;align-items:center;gap:8px;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;z-index:50;white-space:nowrap;
+  transition:opacity .2s,transform .2s
+}
+.toast .ico{width:16px;height:16px}
+.toast.is-on{opacity:1;transform:translateX(-50%) translateY(0)}
+@media(hover:hover){
+  .card:hover{background:var(--card-hi)}
+  .btn:hover,.copy-all:hover,.copy-main:hover{filter:brightness(1.06)}
+  .theme:hover,.chip:hover{background:var(--card-hi)}
+}
+@media(prefers-reduced-motion:reduce){
+  .btn,.copy-main,.copy-sm,.copy-all,.chip,.toast{transition:none;transform:none}
+}
+</style>
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+  </symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 12l5 5L20 7"></path>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3-3"></path>
+  </symbol>
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+    <path d="M6 6l12 12M18 6L6 18"></path>
+  </symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <circle cx="12" cy="12" r="4"></circle>
+    <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+  </symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z"></path>
+  </symbol>
+  <symbol id="i-ios" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.5-1-2.5-3.9zM14.2 5.9c.6-.8 1.1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.8-1.3z"></path>
+  </symbol>
+  <symbol id="i-gp" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M4 2.8v18.4c0 .5.5.8.9.5L20.6 12.5c.4-.2.4-.8 0-1L4.9 2.3c-.4-.3-.9 0-.9.5z"></path>
+  </symbol>
+</svg>
+
+<main>
+<header>
+<button type="button" class="theme" id="theme" aria-label="Chuyển chế độ sáng tối">
+  <svg class="ico sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+  <svg class="ico moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+</button>
+<div class="av" aria-hidden="true">KM</div>
+<h1>Kha Pham Minh</h1>
+<div class="role">Lập trình viên ứng dụng độc lập</div>
+<p class="tag">Làm app nhỏ gọn, chạy mượt, ưu tiên offline và riêng tư. Có mặt trên App Store và Google Play.</p>
+<div class="stats"><span>16 ứng dụng</span><span>Offline-first</span><span>Riêng tư</span></div>
+</header>
+
+<div class="toolbar">
+  <div class="search">
+    <span class="mag" aria-hidden="true"><svg class="ico"><use href="#i-search"></use></svg></span>
+    <input id="q" type="search" placeholder="Tìm ứng dụng…" autocomplete="off" enterkeyhint="search" aria-label="Tìm ứng dụng">
+    <button type="button" class="wipe" id="wipe" aria-label="Xóa tìm kiếm"><svg class="ico"><use href="#i-x"></use></svg></button>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Lọc theo nhóm"><button type="button" class="chip is-on" data-cat="all">Tất cả</button><button type="button" class="chip" data-cat="attendance">Điểm danh</button><button type="button" class="chip" data-cat="scan">Quét mã</button><button type="button" class="chip" data-cat="photo">Ảnh &amp; hiện trường</button><button type="button" class="chip" data-cat="utils">Tiện ích</button></div>
+</div>
+<div class="actions">
+  <button type="button" class="copy-all" data-copy="Các ứng dụng của Kha Pham Minh
+
+Attendance Tracker Offline
+
+App Store: https://apps.apple.com/app/id6496849751
+Google Play: https://play.google.com/store/apps/details?id=com.minhkhacld.attendancetracker
+
+Kimon: QR Event Check-In
+
+App Store: https://apps.apple.com/app/id6444737044
+Google Play: https://play.google.com/store/apps/details?id=com.sheetstoapp
+
+Scan to Sheets: QR &amp; Barcode
+
+App Store: https://apps.apple.com/app/id1641310542
+Google Play: https://play.google.com/store/apps/details?id=com.scantogooglesheets
+
+Scan to Excel: QR &amp; Barcode
+
+App Store: https://apps.apple.com/app/id6745003568
+Google Play: https://play.google.com/store/apps/details?id=com.mobiletopcscanner
+
+Scan to Flow: QR &amp; Barcode
+
+App Store: https://apps.apple.com/app/id6446432287
+Google Play: https://play.google.com/store/apps/details?id=com.minhkhacld.fscanstandard
+
+FScan: QR / Barcode / Text
+
+App Store: https://apps.apple.com/app/id6446367473
+Google Play: https://play.google.com/store/apps/details?id=com.minhkhacld.textdetector
+
+Photo Proof: Site Reports
+
+App Store: https://apps.apple.com/app/id6808667822
+Google Play: https://play.google.com/store/apps/details?id=com.minhkhacld.photoprove
+
+Audity: Daily Safety Checklist
+
+App Store: https://apps.apple.com/app/id6797194208
+Google Play: https://play.google.com/store/apps/details?id=com.minhkhacld.audity
+
+349: Golden Hour Cam
+
+App Store: https://apps.apple.com/app/id6748631428
+
+Aurea Cam: Camera Composition
+
+App Store: https://apps.apple.com/app/id6756518412
+Google Play: https://play.google.com/store/apps/details?id=com.photocomposition
+
+LED Board: Pixel Banner
+
+App Store: https://apps.apple.com/app/id6760245249
+
+Kept: Daily Promise
+
+App Store: https://apps.apple.com/app/id6751644669
+Google Play: https://play.google.com/store/apps/details?id=com.minhkhacld.dailymotivation
+
+Email Reader: MSG, EML Viewer
+
+App Store: https://apps.apple.com/app/id6472813131
+Google Play: https://play.google.com/store/apps/details?id=com.simplemsgreader
+
+Học Excel
+
+App Store: https://apps.apple.com/app/id1639901441
+Google Play: https://play.google.com/store/apps/details?id=com.hocexcel
+
+Stopwatch to Google Sheets
+
+Google Play: https://play.google.com/store/apps/details?id=com.stopwatchtogooglesheets
+
+Learn And Grow Animals
+
+Google Play: https://play.google.com/store/apps/details?id=com.learnandgrowanimals
+">
+    <svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+    <svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+    Sao chép tất cả link
+  </button>
+  <p class="hint">Bấm biểu tượng sao chép để lấy link App Store và Google Play, rồi dán vào TikTok, Instagram.</p>
+</div>
+
+<section class="group" data-cat="attendance">
+<h2 class="sec">Điểm danh &amp; sự kiện</h2>
+<article class="card" data-search="attendance tracker offline điểm danh một chạm, thống kê tỉ lệ có mặt, xuất excel. chạy offline, không cần đăng nhập.">
+<div class="top">
+<img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/e4/10/e6e410d4-a131-2f09-a1c8-380d1708884e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>Attendance Tracker Offline</h3>
+<p>Điểm danh một chạm, thống kê tỉ lệ có mặt, xuất Excel. Chạy offline, không cần đăng nhập.</p>
+</div>
+<button type="button" class="copy-main" data-copy="Attendance Tracker Offline
+
+App Store: https://apps.apple.com/app/id6496849751
+Google Play: https://play.google.com/store/apps/details?id=com.minhkhacld.attendancetracker" aria-label="Sao chép link App Store / Google Play của Attendance Tracker Offline" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/app/id6496849751" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/app/id6496849751" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div><div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/details?id=com.minhkhacld.attendancetracker" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/details?id=com.minhkhacld.attendancetracker" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+<article class="card" data-search="kimon: qr event check-in quét qr check-in khách tại cửa, dữ liệu nằm ngay trong google sheet của bạn.">
+<div class="top">
+<img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/d0/2a/86d02a4a-dd92-1df9-0ddb-72f535c66449/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>Kimon: QR Event Check-In</h3>
+<p>Quét QR check-in khách tại cửa, dữ liệu nằm ngay trong Google Sheet của bạn.</p>
+</div>
+<button type="button" class="copy-main" data-copy="Kimon: QR Event Check-In
+
+App Store: https://apps.apple.com/app/id6444737044
+Google Play: https://play.google.com/store/apps/details?id=com.sheetstoapp" aria-label="Sao chép link App Store / Google Play của Kimon: QR Event Check-In" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/app/id6444737044" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/app/id6444737044" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div><div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/details?id=com.sheetstoapp" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/details?id=com.sheetstoapp" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+</section>
+<section class="group" data-cat="scan">
+<h2 class="sec">Quét mã &amp; bảng tính</h2>
+<article class="card" data-search="scan to sheets: qr &amp; barcode quét qr/mã vạch và đẩy thẳng vào google sheets: kho, tồn kho, điểm danh.">
+<div class="top">
+<img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/4c/4f/6e4c4f0a-de7a-3584-d79c-c3c800632d21/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>Scan to Sheets: QR &amp; Barcode</h3>
+<p>Quét QR/mã vạch và đẩy thẳng vào Google Sheets: kho, tồn kho, điểm danh.</p>
+</div>
+<button type="button" class="copy-main" data-copy="Scan to Sheets: QR &amp; Barcode
+
+App Store: https://apps.apple.com/app/id1641310542
+Google Play: https://play.google.com/store/apps/details?id=com.scantogooglesheets" aria-label="Sao chép link App Store / Google Play của Scan to Sheets: QR &amp; Barcode" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/app/id1641310542" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/app/id1641310542" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div><div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/details?id=com.scantogooglesheets" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/details?id=com.scantogooglesheets" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+<article class="card" data-search="scan to excel: qr &amp; barcode biến điện thoại thành máy quét mã vạch, xuất dữ liệu ra bảng tính nhanh gọn.">
+<div class="top">
+<img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/6a/ba/f66abada-c8d6-7667-ec60-25f0a33a6d36/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>Scan to Excel: QR &amp; Barcode</h3>
+<p>Biến điện thoại thành máy quét mã vạch, xuất dữ liệu ra bảng tính nhanh gọn.</p>
+</div>
+<button type="button" class="copy-main" data-copy="Scan to Excel: QR &amp; Barcode
+
+App Store: https://apps.apple.com/app/id6745003568
+Google Play: https://play.google.com/store/apps/details?id=com.mobiletopcscanner" aria-label="Sao chép link App Store / Google Play của Scan to Excel: QR &amp; Barcode" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/app/id6745003568" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/app/id6745003568" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div><div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/details?id=com.mobiletopcscanner" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/details?id=com.mobiletopcscanner" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+<article class="card" data-search="scan to flow: qr &amp; barcode mỗi lần quét được gửi tới webhook hoặc api của bạn dưới dạng json. không cần backend.">
+<div class="top">
+<img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/d6/8b/0ad68b28-5aab-a003-2ce0-edddada4bd77/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>Scan to Flow: QR &amp; Barcode</h3>
+<p>Mỗi lần quét được gửi tới webhook hoặc API của bạn dưới dạng JSON. Không cần backend.</p>
+</div>
+<button type="button" class="copy-main" data-copy="Scan to Flow: QR &amp; Barcode
+
+App Store: https://apps.apple.com/app/id6446432287
+Google Play: https://play.google.com/store/apps/details?id=com.minhkhacld.fscanstandard" aria-label="Sao chép link App Store / Google Play của Scan to Flow: QR &amp; Barcode" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/app/id6446432287" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/app/id6446432287" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div><div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/details?id=com.minhkhacld.fscanstandard" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/details?id=com.minhkhacld.fscanstandard" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+<article class="card" data-search="fscan: qr / barcode / text quét qr, mã vạch và trích chữ từ ảnh dưới một giây, đồng bộ lên google sheets.">
+<div class="top">
+<img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/81/1b/16811b27-222d-40fc-551b-432adae5ef68/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/128x128bb.jpg" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>FScan: QR / Barcode / Text</h3>
+<p>Quét QR, mã vạch và trích chữ từ ảnh dưới một giây, đồng bộ lên Google Sheets.</p>
+</div>
+<button type="button" class="copy-main" data-copy="FScan: QR / Barcode / Text
+
+App Store: https://apps.apple.com/app/id6446367473
+Google Play: https://play.google.com/store/apps/details?id=com.minhkhacld.textdetector" aria-label="Sao chép link App Store / Google Play của FScan: QR / Barcode / Text" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/app/id6446367473" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/app/id6446367473" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div><div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/details?id=com.minhkhacld.textdetector" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/details?id=com.minhkhacld.textdetector" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+</section>
+<section class="group" data-cat="photo">
+<h2 class="sec">Ảnh &amp; công việc hiện trường</h2>
+<article class="card" data-search="photo proof: site reports chụp ảnh kèm giờ, gps, ghi chú rồi xuất báo cáo pdf/excel chuyên nghiệp.">
+<div class="top">
+<img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/43/36/0a43363d-9ad1-909a-1eee-d9ae2cf38bd6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>Photo Proof: Site Reports</h3>
+<p>Chụp ảnh kèm giờ, GPS, ghi chú rồi xuất báo cáo PDF/Excel chuyên nghiệp.</p>
+</div>
+<button type="button" class="copy-main" data-copy="Photo Proof: Site Reports
+
+App Store: https://apps.apple.com/app/id6808667822
+Google Play: https://play.google.com/store/apps/details?id=com.minhkhacld.photoprove" aria-label="Sao chép link App Store / Google Play của Photo Proof: Site Reports" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/app/id6808667822" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/app/id6808667822" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div><div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/details?id=com.minhkhacld.photoprove" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/details?id=com.minhkhacld.photoprove" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+<article class="card" data-search="audity: daily safety checklist checklist an toàn hằng ngày, hằng tuần: làm trong vài phút, xuất pdf. dùng offline.">
+<div class="top">
+<img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/fe/4a/99fe4af1-a82d-d859-8b5e-9047ac1c6bbb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>Audity: Daily Safety Checklist</h3>
+<p>Checklist an toàn hằng ngày, hằng tuần: làm trong vài phút, xuất PDF. Dùng offline.</p>
+</div>
+<button type="button" class="copy-main" data-copy="Audity: Daily Safety Checklist
+
+App Store: https://apps.apple.com/app/id6797194208
+Google Play: https://play.google.com/store/apps/details?id=com.minhkhacld.audity" aria-label="Sao chép link App Store / Google Play của Audity: Daily Safety Checklist" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/app/id6797194208" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/app/id6797194208" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div><div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/details?id=com.minhkhacld.audity" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/details?id=com.minhkhacld.audity" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+<article class="card" data-search="349: golden hour cam camera với bộ lọc phim giờ vàng xem trực tiếp, lưới tỉ lệ vàng và tem ngày giờ, vị trí.">
+<div class="top">
+<img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/3c/2a/ca3c2a2e-743b-4708-46f4-7e0fdd49aeb9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>349: Golden Hour Cam</h3>
+<p>Camera với bộ lọc phim giờ vàng xem trực tiếp, lưới tỉ lệ vàng và tem ngày giờ, vị trí.</p>
+</div>
+<button type="button" class="copy-main" data-copy="349: Golden Hour Cam
+
+App Store: https://apps.apple.com/app/id6748631428" aria-label="Sao chép link App Store của 349: Golden Hour Cam" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/app/id6748631428" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/app/id6748631428" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+<article class="card" data-search="aurea cam: camera composition lưới bố cục theo thời gian thực giúp bạn chụp ảnh đẹp như nhiếp ảnh gia.">
+<div class="top">
+<img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/56/0b/d9560b26-4908-c9f1-a032-855a79ca4fe2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>Aurea Cam: Camera Composition</h3>
+<p>Lưới bố cục theo thời gian thực giúp bạn chụp ảnh đẹp như nhiếp ảnh gia.</p>
+</div>
+<button type="button" class="copy-main" data-copy="Aurea Cam: Camera Composition
+
+App Store: https://apps.apple.com/app/id6756518412
+Google Play: https://play.google.com/store/apps/details?id=com.photocomposition" aria-label="Sao chép link App Store / Google Play của Aurea Cam: Camera Composition" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/app/id6756518412" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/app/id6756518412" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div><div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/details?id=com.photocomposition" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/details?id=com.photocomposition" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+</section>
+<section class="group" data-cat="utils">
+<h2 class="sec">Tiện ích &amp; học tập</h2>
+<article class="card" data-search="led board: pixel banner biến điện thoại thành bảng led cổ vũ cho concert, sân vận động, đón sân bay.">
+<div class="top">
+<img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/bd/b7/c4bdb76a-c2b1-5706-fd07-d25304a46a90/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>LED Board: Pixel Banner</h3>
+<p>Biến điện thoại thành bảng LED cổ vũ cho concert, sân vận động, đón sân bay.</p>
+</div>
+<button type="button" class="copy-main" data-copy="LED Board: Pixel Banner
+
+App Store: https://apps.apple.com/app/id6760245249" aria-label="Sao chép link App Store của LED Board: Pixel Banner" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/app/id6760245249" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/app/id6760245249" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+<article class="card" data-search="kept: daily promise mỗi ngày giữ một lời hứa nhỏ với chính mình. đơn giản, không áp lực chuỗi ngày.">
+<div class="top">
+<img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/40/ce/4d40cea7-345f-3f06-0909-f11c793e2f69/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>Kept: Daily Promise</h3>
+<p>Mỗi ngày giữ một lời hứa nhỏ với chính mình. Đơn giản, không áp lực chuỗi ngày.</p>
+</div>
+<button type="button" class="copy-main" data-copy="Kept: Daily Promise
+
+App Store: https://apps.apple.com/app/id6751644669
+Google Play: https://play.google.com/store/apps/details?id=com.minhkhacld.dailymotivation" aria-label="Sao chép link App Store / Google Play của Kept: Daily Promise" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/app/id6751644669" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/app/id6751644669" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div><div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/details?id=com.minhkhacld.dailymotivation" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/details?id=com.minhkhacld.dailymotivation" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+<article class="card" data-search="email reader: msg, eml viewer mở và đọc file email .msg, .eml ngay trên điện thoại, xem cả tệp đính kèm.">
+<div class="top">
+<img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/0e/b6/560eb6d0-8106-af6a-c2dc-1f34fc01fa9b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>Email Reader: MSG, EML Viewer</h3>
+<p>Mở và đọc file email .msg, .eml ngay trên điện thoại, xem cả tệp đính kèm.</p>
+</div>
+<button type="button" class="copy-main" data-copy="Email Reader: MSG, EML Viewer
+
+App Store: https://apps.apple.com/app/id6472813131
+Google Play: https://play.google.com/store/apps/details?id=com.simplemsgreader" aria-label="Sao chép link App Store / Google Play của Email Reader: MSG, EML Viewer" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/app/id6472813131" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/app/id6472813131" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div><div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/details?id=com.simplemsgreader" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/details?id=com.simplemsgreader" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+<article class="card" data-search="học excel học tin học văn phòng từng bước, có hình minh họa và trắc nghiệm, học cả khi offline.">
+<div class="top">
+<img class="ic" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/45/48/8f4548cc-123d-43f5-bff1-cce6807efc78/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/128x128bb.jpg" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>Học Excel</h3>
+<p>Học tin học văn phòng từng bước, có hình minh họa và trắc nghiệm, học cả khi offline.</p>
+</div>
+<button type="button" class="copy-main" data-copy="Học Excel
+
+App Store: https://apps.apple.com/app/id1639901441
+Google Play: https://play.google.com/store/apps/details?id=com.hocexcel" aria-label="Sao chép link App Store / Google Play của Học Excel" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/app/id1639901441" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/app/id1639901441" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div><div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/details?id=com.hocexcel" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/details?id=com.hocexcel" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+<article class="card" data-search="stopwatch to google sheets bấm giờ và lưu kết quả thẳng vào google sheets.">
+<div class="top">
+<img class="ic" src="https://play-lh.googleusercontent.com/8c8D2-72WOWfSih0szqfYTqz4n_yYbmLh5LJKBl6Jvr5vjWUO5BPeoLDRdObQ4qrZrdYIjaNBGJTG_1lRu4JPA=s128" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>Stopwatch to Google Sheets</h3>
+<p>Bấm giờ và lưu kết quả thẳng vào Google Sheets.</p>
+</div>
+<button type="button" class="copy-main" data-copy="Stopwatch to Google Sheets
+
+Google Play: https://play.google.com/store/apps/details?id=com.stopwatchtogooglesheets" aria-label="Sao chép link Google Play của Stopwatch to Google Sheets" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/details?id=com.stopwatchtogooglesheets" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/details?id=com.stopwatchtogooglesheets" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+<article class="card" data-search="learn and grow animals trò chơi cho bé nuôi và học về 60 con vật với hoạt hình ngộ nghĩnh.">
+<div class="top">
+<img class="ic" src="https://play-lh.googleusercontent.com/eLjq6zzZAXvfrFP3DABoOhGIKAwsOvQUAXdQYGtSn6gYpEx8nM5JfsLAJNNOx3-d5C7UJdzIeWntDFlzD7VK1g=s128" alt="" width="60" height="60" loading="eager" decoding="async">
+<div class="tx">
+<h3>Learn And Grow Animals</h3>
+<p>Trò chơi cho bé nuôi và học về 60 con vật với hoạt hình ngộ nghĩnh.</p>
+</div>
+<button type="button" class="copy-main" data-copy="Learn And Grow Animals
+
+Google Play: https://play.google.com/store/apps/details?id=com.learnandgrowanimals" aria-label="Sao chép link Google Play của Learn And Grow Animals" title="Sao chép link để dán vào bài viết">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+<div class="btns"><div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/details?id=com.learnandgrowanimals" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/details?id=com.learnandgrowanimals" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div></div>
+</article>
+</section>
+
+<div class="empty" role="status">Không tìm thấy ứng dụng nào. Thử từ khóa khác nhé.</div>
+
+<section class="dev">
+  <h2>Trang nhà phát triển</h2>
+  <p>Xem toàn bộ ứng dụng trên cửa hàng.</p>
+  <div class="btns">
+    <div class="split is-ios">
+<a class="btn ios" href="https://apps.apple.com/vn/developer/pham-minh-kha/id1639024793" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-ios"></use></svg>
+<span>App Store</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://apps.apple.com/vn/developer/pham-minh-kha/id1639024793" aria-label="Sao chép link App Store" title="Sao chép link App Store">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+    <div class="split is-gp">
+<a class="btn gp" href="https://play.google.com/store/apps/developer?id=Kha+Pham+Minh" rel="noopener" target="_blank">
+<svg class="ico" aria-hidden="true"><use href="#i-gp"></use></svg>
+<span>Google Play</span>
+</a>
+<button type="button" class="copy-sm" data-copy="https://play.google.com/store/apps/developer?id=Kha+Pham+Minh" aria-label="Sao chép link Google Play" title="Sao chép link Google Play">
+<svg class="ico ico-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+<svg class="ico ico-check" aria-hidden="true"><use href="#i-check"></use></svg>
+</button>
+</div>
+  </div>
+</section>
+
+<footer>© 2026 Kha Pham Minh · Made in Vietnam</footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer, copiedTimer;
+  function toast(msg){
+    toastEl.innerHTML='<svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg>'+msg;
+    toastEl.classList.add('is-on');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('is-on')},1800);
+  }
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;
+    ta.setAttribute('readonly','');
+    ta.setAttribute('aria-hidden','true');
+    ta.style.cssText='position:fixed;top:0;left:0;width:1px;height:1px;padding:0;border:0;opacity:0;outline:none;background:transparent';
+    document.body.appendChild(ta);
+    if(navigator.userAgent.match(/ipad|iphone|ipod/i)){
+      var range=document.createRange();
+      range.selectNodeContents(ta);
+      var sel=window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      ta.setSelectionRange(0,text.length);
+    }else{
+      ta.select();
+    }
+    var ok=false;
+    try{ok=document.execCommand('copy')}catch(e){ok=false}
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text,btn){
+    function done(ok){
+      if(!ok){toast('Không sao chép được');return}
+      toast('Đã sao chép');
+      if(!btn)return;
+      document.querySelectorAll('.is-copied').forEach(function(el){el.classList.remove('is-copied')});
+      btn.classList.add('is-copied');
+      clearTimeout(copiedTimer);
+      copiedTimer=setTimeout(function(){btn.classList.remove('is-copied')},1800);
+    }
+    if(navigator.clipboard&&window.isSecureContext){
+      navigator.clipboard.writeText(text).then(function(){done(true)}).catch(function(){done(fallbackCopy(text))});
+    }else{
+      done(fallbackCopy(text));
+    }
+  }
+  document.addEventListener('click',function(ev){
+    var btn=ev.target.closest('[data-copy]');
+    if(!btn)return;
+    ev.preventDefault();
+    copyText(btn.getAttribute('data-copy'),btn);
+  });
+
+  var root=document.documentElement;
+  var themeBtn=document.getElementById('theme');
+  function setTheme(t){
+    root.setAttribute('data-theme',t);
+    try{localStorage.setItem('theme',t)}catch(e){}
+    var light=t==='light';
+    themeBtn.setAttribute('aria-label',light?'Chuyển sang chế độ tối':'Chuyển sang chế độ sáng');
+    var meta=document.querySelector('meta[name="theme-color"]');
+    if(meta)meta.setAttribute('content',light?'#eef1f8':'#0a0e1a');
+  }
+  themeBtn.addEventListener('click',function(){
+    setTheme(root.getAttribute('data-theme')==='light'?'dark':'light');
+  });
+  setTheme(root.getAttribute('data-theme')||'dark');
+
+  var q=document.getElementById('q');
+  var wipe=document.getElementById('wipe');
+  var chips=document.getElementById('chips');
+  var cat='all';
+  function apply(){
+    var query=q.value.trim().toLowerCase();
+    document.querySelector('.search').classList.toggle('has-q',query.length>0);
+    var visible=0;
+    document.querySelectorAll('.group').forEach(function(sec){
+      if(cat!=='all'&&sec.getAttribute('data-cat')!==cat){
+        sec.hidden=true;
+        return;
+      }
+      var n=0;
+      sec.querySelectorAll('.card').forEach(function(card){
+        var show=!query||card.getAttribute('data-search').indexOf(query)!==-1;
+        card.hidden=!show;
+        if(show)n++;
+      });
+      sec.hidden=n===0;
+      visible+=n;
+    });
+    document.body.classList.toggle('is-empty',visible===0);
+  }
+  q.addEventListener('input',apply);
+  wipe.addEventListener('click',function(){q.value='';q.focus();apply()});
+  chips.addEventListener('click',function(ev){
+    var b=ev.target.closest('.chip');
+    if(!b)return;
+    cat=b.getAttribute('data-cat');
+    chips.querySelectorAll('.chip').forEach(function(c){c.classList.toggle('is-on',c===b)});
+    apply();
+  });
+})();
+</script>
+</body>
+</html>
+
